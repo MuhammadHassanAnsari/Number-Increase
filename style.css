@@ -1,0 +1,32 @@
+* {
+    font-family: "poppins";
+}
+
+div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    height: 90vh;
+}
+
+span{
+    font-size: 2em;
+    text-align: center;
+}
+
+button {
+    padding: 10px;
+    width: 8%;
+    background: #fbca1f;
+    border: 3px solid black;
+    border-radius: 0.4em;
+    box-shadow: 0.1em 0.1em;
+    cursor: pointer;
+}
+
+button:hover {
+    box-shadow: 0.15em 0.15em;
+}
+
+
